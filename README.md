@@ -6,7 +6,7 @@ Projeto em Python que usa aprendizado de máquina para classificar mensagens com
 
 - Python
 - scikit-learn
-- TF-IDF (´vetorização de texto`)
+- TF-IDF (´vetorização`)
 - Multinomial Naive Bayes (`MultinomialNB`)
 
 ## Como funciona
